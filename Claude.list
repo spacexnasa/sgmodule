@@ -1,0 +1,46 @@
+# NAME: Claude
+# AUTHOR: internet
+# REPO: https://github.com/
+# UPDATED: 2099-06-06 09:20:01
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 33
+# TOTAL: 39
+DOMAIN,cdn.usefathom.com
+DOMAIN,downloads.claude.ai
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,o1158394.ingest.sentry.io
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.fedstart.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,cloudflarecaptcha.com
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,datadoghq.eu
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,honeycomb.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,posthog.com
+DOMAIN-SUFFIX,sift.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,withpersona.com
