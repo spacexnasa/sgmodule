@@ -1147,10 +1147,6 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 ^https?:\/\/api\.mcd\.cn\/bff\/portal\/(richpop|home\/splash) - reject-200
 ^https?:\/\/api\.mcd\.cn\/bff\/portal\/(home\/splash|richpop) - reject
 ^https?:\/\/api\.m\.mi\.com\/v1\/app\/start - reject-200
-#^https?:\/\/api\.m\.jd\.com\/client\.action\?(?:[^#?&]+&)*functionId=start - reject-img
-^https?:\/\/api\.m\.jd\.com\/client\.action\?(?:[^#?&]+&)*functionId=home_launchConfig - reject-200
-#^https?:\/\/api\.m\.jd\.com\/client\.action\?(?:[^#?&]+&)*functionId=getWidgetV1052 - reject
-#^https?:\/\/api\.m\.jd\.com\/client\.action\?(?:[^#?&]+&)*functionId=(start|queryMaterialAdverts) - reject-200
 ^https?:\/\/api\.livelab\.com\.cn\/pgc\/advert - reject-200
 ^https?:\/\/api\.laifeng\.com\/v\d\/start\/ads - reject
 ^https?:\/\/api\.kurobbs\.com\/config\/getOpenScreen - reject-200
