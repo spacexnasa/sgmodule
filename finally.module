@@ -1,5 +1,5 @@
-#!name=finally_module
-#!desc=Shadowrocket finall module
+#!name=finally.module
+#!desc=Shadowrocket finally module
 #!author=from internet
 #!homepage=https://github.com
 
@@ -55905,6 +55905,13 @@ URL-REGEX,^https?:\/\/api\.zhihu\.com\/message-push\/event,REJECT
 URL-REGEX,^https?:\/\/api\.zhihu\.com\/moments\/recent,REJECT-DICT
 URL-REGEX,^https?:\/\/api\.zhihu\.com\/root\/window,REJECT-DICT
 URL-REGEX,^https?:\/\/api\.zhihu\.com\/settings\/new\/notification,REJECT
+DOMAIN-SUFFIX,ads-api.twitter.com,REJECT
+DOMAIN-SUFFIX,ads-api.x.com,REJECT
+DOMAIN-SUFFIX,ads.x.com,REJECT
+DOMAIN-SUFFIX,analytics.twitter.com,REJECT
+DOMAIN-SUFFIX,analytics.x.com,REJECT
+DOMAIN-SUFFIX,business.twitter.com,REJECT
+DOMAIN-SUFFIX,business.x.com,REJECT
 
 [URL Rewrite]
 https?:\/\/res\.xiaojukeji\.com\/resapi\/activity\/get(Ruled|Preload|PasMultiNotices) - reject-200
