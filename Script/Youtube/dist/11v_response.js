@@ -4555,8 +4555,9 @@
       this.name=e??"",this.isDebug=n?.debug??!1,e&&this.debug(`${e} Start`),this.className=t??"",this.init()
     }
     static getInstance(e,t){
+      // Shadowrocket: always use the Surge-compatible API
       let n="Surge";
-      return typeof $loon<"u"?n="Loon":typeof $task<"u"&&(n="QuanX"),ue.instances[n]||(ue.instances[n]=ue.classNames[n](e,n,t)),ue.instances[n]
+      return ue.instances[n]||(ue.instances[n]=ue.classNames[n](e,n,t)),ue.instances[n]
     }
     createProxy(e){
       return new Proxy(e,{
