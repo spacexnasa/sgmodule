@@ -9,7 +9,8 @@
   const CONTENT_ENCODING = "content-encoding";
   const DEFAULT_PARAMS = { captionLang: "off", blockUpload: true, blockImmersive: true, blockShorts: false };
 
-  const isQuanX = typeof $task !== "undefined" && typeof $loon === "undefined";
+  // Shadowrocket: always use the Surge-compatible API ($persistentStore, $request.body)
+  const isQuanX = false;
   let DEBUG = false;
   const log = (m) => DEBUG && console.log(m);
 
